@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/arkaprabha2005/LeetJourney/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [1267-count-servers-that-communicate](https://github.com/arkaprabha2005/LeetJourney/tree/master/1267-count-servers-that-communicate) |
+| [1357-apply-discount-every-n-orders](https://github.com/arkaprabha2005/LeetJourney/tree/master/1357-apply-discount-every-n-orders) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/arkaprabha2005/LeetJourney/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/arkaprabha2005/LeetJourney/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/arkaprabha2005/LeetJourney/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0383-ransom-note](https://github.com/arkaprabha2005/LeetJourney/tree/master/0383-ransom-note) |
+| [1357-apply-discount-every-n-orders](https://github.com/arkaprabha2005/LeetJourney/tree/master/1357-apply-discount-every-n-orders) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/arkaprabha2005/LeetJourney/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Binary Indexed Tree
 |  |
@@ -78,4 +80,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3360-stone-removal-game](https://github.com/arkaprabha2005/LeetJourney/tree/master/3360-stone-removal-game) |
+## Design
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/arkaprabha2005/LeetJourney/tree/master/1357-apply-discount-every-n-orders) |
 <!---LeetCode Topics End-->
