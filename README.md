@@ -9,10 +9,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2409-count-days-spent-together](https://github.com/arkaprabha2005/LeetJourney/tree/master/2409-count-days-spent-together) |
 | [3360-stone-removal-game](https://github.com/arkaprabha2005/LeetJourney/tree/master/3360-stone-removal-game) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/arkaprabha2005/LeetJourney/tree/master/3723-maximize-sum-of-squares-of-digits) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/arkaprabha2005/LeetJourney/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Greedy
 |  |
 | ------- |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/arkaprabha2005/LeetJourney/tree/master/3723-maximize-sum-of-squares-of-digits) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/arkaprabha2005/LeetJourney/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Array
 |  |
 | ------- |
@@ -24,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/arkaprabha2005/LeetJourney/tree/master/2295-replace-elements-in-an-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/arkaprabha2005/LeetJourney/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/arkaprabha2005/LeetJourney/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/arkaprabha2005/LeetJourney/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
@@ -61,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2089-find-target-indices-after-sorting-array](https://github.com/arkaprabha2005/LeetJourney/tree/master/2089-find-target-indices-after-sorting-array) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/arkaprabha2005/LeetJourney/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Two Pointers
 |  |
 | ------- |
