@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/arkaprabha2005/LeetJourney/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [1267-count-servers-that-communicate](https://github.com/arkaprabha2005/LeetJourney/tree/master/1267-count-servers-that-communicate) |
 | [1357-apply-discount-every-n-orders](https://github.com/arkaprabha2005/LeetJourney/tree/master/1357-apply-discount-every-n-orders) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/arkaprabha2005/LeetJourney/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/arkaprabha2005/LeetJourney/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2256-minimum-average-difference](https://github.com/arkaprabha2005/LeetJourney/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/arkaprabha2005/LeetJourney/tree/master/2295-replace-elements-in-an-array) |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/arkaprabha2005/LeetJourney/tree/master/0125-valid-palindrome) |
 | [0383-ransom-note](https://github.com/arkaprabha2005/LeetJourney/tree/master/0383-ransom-note) |
 | [1844-replace-all-digits-with-characters](https://github.com/arkaprabha2005/LeetJourney/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/arkaprabha2005/LeetJourney/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/arkaprabha2005/LeetJourney/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2409-count-days-spent-together](https://github.com/arkaprabha2005/LeetJourney/tree/master/2409-count-days-spent-together) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/arkaprabha2005/LeetJourney/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -70,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/arkaprabha2005/LeetJourney/tree/master/0125-valid-palindrome) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/arkaprabha2005/LeetJourney/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/arkaprabha2005/LeetJourney/tree/master/3884-first-matching-character-from-both-ends) |
 ## Depth-First Search
 |  |
