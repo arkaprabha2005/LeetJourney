@@ -124,4 +124,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/arkaprabha2005/LeetJourney/tree/master/2256-minimum-average-difference) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/arkaprabha2005/LeetJourney/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
