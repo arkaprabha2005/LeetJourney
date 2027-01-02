@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0383-ransom-note](https://github.com/arkaprabha2005/LeetJourney/tree/master/0383-ransom-note) |
 | [1357-apply-discount-every-n-orders](https://github.com/arkaprabha2005/LeetJourney/tree/master/1357-apply-discount-every-n-orders) |
+| [1796-second-largest-digit-in-a-string](https://github.com/arkaprabha2005/LeetJourney/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/arkaprabha2005/LeetJourney/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/arkaprabha2005/LeetJourney/tree/master/2295-replace-elements-in-an-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/arkaprabha2005/LeetJourney/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0125-valid-palindrome](https://github.com/arkaprabha2005/LeetJourney/tree/master/0125-valid-palindrome) |
 | [0383-ransom-note](https://github.com/arkaprabha2005/LeetJourney/tree/master/0383-ransom-note) |
+| [1796-second-largest-digit-in-a-string](https://github.com/arkaprabha2005/LeetJourney/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/arkaprabha2005/LeetJourney/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/arkaprabha2005/LeetJourney/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/arkaprabha2005/LeetJourney/tree/master/2053-kth-distinct-string-in-an-array) |
